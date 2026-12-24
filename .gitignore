@@ -1,0 +1,17 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Browser profile created during local previews
+.chrome-preview/
+
+# Dependencies (not required by this static project)
+node_modules/
